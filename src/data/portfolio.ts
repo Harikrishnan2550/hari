@@ -143,6 +143,15 @@ export const portfolioData: PortfolioData = {
       featured: true
     },
     {
+      id: "gusto",
+      title: "Gusto Frozen Foods",
+      description: "Designed and developed a highly interactive, animated showcase website for a premium fruit pulp manufacturing company. Built with Next.js and JavaScript, featuring premium layouts, custom animations, and responsive components.",
+      image: "/joozmi.png",
+      tags: ["Next.js", "JavaScript", "Tailwind CSS", "Animations", "Responsive Design"],
+      liveUrl: "https://gustofrozenfoods.com/",
+      featured: true
+    },
+    {
       id: "telaura",
       title: "Telaura Mobile Shop (Dubai)",
       description: "Created a responsive retail business website for mobile sales. Developed custom inquiry workflows, reusable UI components, and optimized user flows for international clients.",
