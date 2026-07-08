@@ -42,9 +42,7 @@ export function Footer() {
             </a>
 
             <a
-              href="https://wa.me/918714302550"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="whatsapp://send?phone=918714302550"
               className="text-zinc-400 hover:text-white transition-colors duration-300"
               aria-label="WhatsApp"
             >

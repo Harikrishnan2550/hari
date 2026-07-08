@@ -66,7 +66,7 @@ export function Hero() {
                 View My Work <ArrowUpRight className="h-4 w-4" />
               </Button>
             </a>
-            <a href="https://wa.me/918714302550" target="_blank" rel="noopener noreferrer">
+            <a href="whatsapp://send?phone=918714302550">
               <Button variant="secondary" className="h-12 px-6 gap-2 rounded-full">
                 Contact Me <ArrowUpRight className="h-4 w-4" />
               </Button>

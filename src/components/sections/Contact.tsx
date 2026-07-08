@@ -70,7 +70,7 @@ export function Contact() {
                 <p className="text-sm sm:text-base text-zinc-400 font-medium max-w-md">
                   I&apos;m currently available for freelance projects, full-time opportunities, and collaborative contracts.
                 </p>
-                <a href="https://wa.me/918714302550" target="_blank" rel="noopener noreferrer" className="inline-block pt-2">
+                <a href="whatsapp://send?phone=918714302550" className="inline-block pt-2">
                   <Button variant="primary" className="h-12 px-6 gap-2 rounded-full">
                     Let&apos;s Work Together <ArrowUpRight className="h-4 w-4" />
                   </Button>
@@ -90,9 +90,7 @@ export function Contact() {
                       Phone Number
                     </span>
                     <a
-                      href="https://wa.me/918714302550"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                      href="whatsapp://send?phone=918714302550"
                       className="text-sm font-semibold text-white hover:text-zinc-300 transition-colors duration-300"
                     >
                       {portfolioData.phone}
