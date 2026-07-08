@@ -24,9 +24,11 @@ function ProjectCard({
     offset: ["start start", "end start"]
   });
 
-  // Slowly scale down and fade out the card once it sticks and is covered by the next card
-  const scale = useTransform(scrollYProgress, [0, 1], [1, 0.92]);
-  const opacity = useTransform(scrollYProgress, [0, 1], [1, 0.6]);
+  // Slowly scale down, fade out, slide up, and tilt back the card once it sticks and is covered by the next card
+  const scale = useTransform(scrollYProgress, [0, 1], [1, 0.88]);
+  const opacity = useTransform(scrollYProgress, [0, 1], [1, 0.3]);
+  const rotateX = useTransform(scrollYProgress, [0, 1], [0, -12]);
+  const y = useTransform(scrollYProgress, [0, 1], [0, -30]);
 
   return (
     <div
@@ -35,15 +37,25 @@ function ProjectCard({
       style={{
         // Stack cards with a stepped top offset so preceding cards' headers remain visible
         top: `calc(100px + ${index * 24}px)`,
+        perspective: "1000px",
       }}
     >
       <motion.div
-        initial={{ opacity: 0, y: 50 }}
+        initial={{ opacity: 0, y: -100 }}
         whileInView={{ opacity: 1, y: 0 }}
         viewport={{ once: false, amount: 0.15 }}
-        transition={{ type: "spring" as const, stiffness: 60, damping: 16, mass: 0.8 }}
+        transition={{ type: "spring" as const, stiffness: 45, damping: 14, mass: 0.9 }}
       >
-        <motion.div style={{ scale, opacity }} className="origin-top">
+        <motion.div 
+          style={{ 
+            scale, 
+            opacity, 
+            rotateX, 
+            y,
+            transformStyle: "preserve-3d"
+          }} 
+          className="origin-top"
+        >
           <a
             href={project.liveUrl || project.githubUrl || "#"}
             target="_blank"
