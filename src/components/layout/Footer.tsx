@@ -42,9 +42,11 @@ export function Footer() {
             </a>
 
             <a
-              href={`tel:${portfolioData.phone}`}
+              href="https://wa.me/918714302550"
+              target="_blank"
+              rel="noopener noreferrer"
               className="text-zinc-400 hover:text-white transition-colors duration-300"
-              aria-label="Phone"
+              aria-label="WhatsApp"
             >
               <Phone className="h-4.5 w-4.5" />
             </a>

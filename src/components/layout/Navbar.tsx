@@ -82,7 +82,7 @@ export function Navbar() {
 
         {/* Desktop CTA Button */}
         <div className="hidden md:block">
-          <a href={`tel:${portfolioData.phone.replace(/\s+/g, "")}`}>
+          <a href="https://wa.me/918714302550" target="_blank" rel="noopener noreferrer">
             <Button size="sm" variant="primary" className="h-9 px-4 text-[11px] uppercase tracking-wider font-semibold gap-1 shadow-none rounded-full">
               Let&apos;s Talk <ArrowUpRight className="h-3.5 w-3.5" />
             </Button>
@@ -103,7 +103,7 @@ export function Navbar() {
                   {link.label}
                 </a>
               ))}
-              <a href={`tel:${portfolioData.phone.replace(/\s+/g, "")}`} className="w-full mt-3 px-3">
+              <a href="https://wa.me/918714302550" target="_blank" rel="noopener noreferrer" className="w-full mt-3 px-3">
                 <Button variant="primary" className="w-full h-10 rounded-full text-xs uppercase tracking-wider font-bold shadow-none gap-1">
                   Let&apos;s Talk <ArrowUpRight className="h-3.5 w-3.5" />
                 </Button>
