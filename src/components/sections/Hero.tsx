@@ -27,7 +27,7 @@ export function Hero() {
   };
 
   return (
-    <section id="home" className="relative min-h-screen pt-28 pb-12 px-6 flex flex-col justify-between bg-transparent">
+    <section id="home" className="relative min-h-screen pt-28 pb-12 px-6 flex flex-col justify-between bg-transparent overflow-hidden">
       <div className="max-w-6xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-center my-auto">
         
         {/* Left Side: Header Copy */}
@@ -45,10 +45,10 @@ export function Hero() {
           </motion.span>
           
           <motion.div variants={itemVariants} className="space-y-1">
-            <h1 className="text-6xl sm:text-8xl md:text-9xl font-normal leading-[0.85] text-white uppercase heading-display tracking-tight">
+            <h1 className="text-5xl sm:text-8xl md:text-9xl font-normal leading-[0.85] text-white uppercase heading-display tracking-tight">
               MERN STACK
             </h1>
-            <h1 className="text-6xl sm:text-8xl md:text-9xl font-normal leading-[0.85] text-white uppercase heading-display tracking-tight">
+            <h1 className="text-5xl sm:text-8xl md:text-9xl font-normal leading-[0.85] text-white uppercase heading-display tracking-tight">
               DEVELOPER
             </h1>
           </motion.div>
@@ -94,7 +94,7 @@ export function Hero() {
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
-            className="relative w-full max-w-[380px] h-[440px] rounded-2xl overflow-hidden border border-white/5 shadow-2xl bg-zinc-950 z-10"
+            className="relative w-full max-w-[380px] aspect-[4/5] sm:h-[440px] rounded-2xl overflow-hidden border border-white/5 shadow-2xl bg-zinc-950 z-10"
           >
             {/* 1. Micro Dot Matrix Pattern */}
             <div className="absolute inset-0 opacity-[0.02] bg-[radial-gradient(#fff_1px,transparent_1px)] [background-size:16px_16px] z-0 pointer-events-none" />

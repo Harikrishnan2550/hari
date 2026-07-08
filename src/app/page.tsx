@@ -14,7 +14,7 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <main className="flex-grow relative z-0">
+      <main className="flex-grow relative z-0 overflow-x-hidden">
         <FloatingBackground />
         <Hero />
         <Marquee />
